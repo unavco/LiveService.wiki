@@ -12,4 +12,4 @@ Some item to consider while determining user access and group permissions:
 
 
 Suggested criteria for determining a station's status:
-Uptime, downtime, last check, next check, what kind of check is being performed. Voltage,temp, etc.  Storage used/availible, firmware, Satellites tracked. These are must haves. It would be nice to have an output from the met stream. I know a lot of end uses would love to be able to look at met data. 
+Uptime, downtime, last check, next check, what kind of check is being performed. Voltage,temp, etc.  Storage used/availible, firmware, Satellites tracked (L1, L2 signal). These are must haves. It would be nice to have an output from the met stream. I know a lot of end uses would love to be able to look at met data. 
